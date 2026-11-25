@@ -1,0 +1,8 @@
+# Python bytecode created while running examples or tests
+__pycache__/
+*.py[cod]
+
+# qmesh output.  Input shapefiles remain versioned; every mesh example writes
+# its derived raster, gmsh files, and visualisation shapefile with this name.
+**/idealised.*
+**/meshMetric.nc
