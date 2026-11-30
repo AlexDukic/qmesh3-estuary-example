@@ -1,18 +1,14 @@
-# Idealised Meshes
+# qmesh3 Estuary Example
 
-Collection of idealised mesh-generation examples built around `qmesh3`.
+This repository contains the Severn Estuary mesh generation example adapted and tested using qmesh3 and Gmsh 4.12.1.
 
-These cases are small, self-contained examples for generating 2D meshes from
-line and polygon shapefiles. Each example folder contains:
+# Purpose
 
-- one main Python script that drives the mesh generation
-- supporting shapefile-construction scripts where the input geometry is created
-  programmatically
-- a local `README.md` describing the expected run order for that case
+The original estuary example from the UoE HydroComputing mesh examples was run and verified using qmesh3. The objective of this repository is to demonstrate that the estuary workflow is compatible with qmesh3 and can successfully generate a mesh.
 
 ## qmesh3
 
-These examples are intended to be run with `qmesh3` rather than the older
+The example is intended to be run with `qmesh3` rather than the older
 `qmesh` package.
 
 Upstream `qmesh3` repository:
@@ -24,6 +20,23 @@ Typical usage in this repository looks like:
 ```bash
 ~/qmesh3/qmesh/bin/python circular_mesh/idealised_mesh_generation_3.py
 ```
+# Generated Files
+
+The workflow generates:
+
+meshMetric.nc - mesh metric raster
+severn_mesh.geo - Gmsh geometry file
+severn_mesh.fld - Gmsh mesh-size field
+severn_mesh.msh - final mesh
+
+# Mesh Sensitivity Study
+
+Two mesh configurations were generated:
+
+Mesh	Description
+severn_mesh_original.msh	Original mesh generated using the example gradation parameters
+severn_mesh_fine.msh	Refined mesh generated using modified gradation parameters to increase mesh resolution by reducing to 1/2 over the coast 
+
 
 ## Test all examples
 
