@@ -86,3 +86,19 @@ cd ..
   and converted mesh shapefiles are not treated as source files here.
 - The shared helper in `mesh_utils/` writes meshes in a format that the local
   `qmesh3` workflow can read back reliably.
+  # Current Configuration
+
+The version of estuary_mesh_generation_3.py in this repository is configured to generate the refined mesh using:
+
+gradation_params = [
+(150.0, 10000.0, 3.0),
+(250.0, 10000.0, 1.75, 0.002),
+(600.0, 10000.0, 1.5, 0.001),
+(2000.0, 10000.0, 0.5)
+]
+# Reproducing the Original Mesh
+
+To regenerate the original mesh, replace the current gradation_params with the original parameter set used in the example and rerun:
+
+python3 estuary_mesh_generation_3.py
+
