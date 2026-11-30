@@ -60,3 +60,19 @@ by the example scripts in this repository when they run with the local
 The geometry, loops, polygons, gradation rasters, and mesh-domain objects are
 still created through `qmesh3`; `mesh_utils` only helps with the final
 `gmsh` write/mesh step.
+# Current Configuration
+
+The version of estuary_mesh_generation_3.py in this repository is configured to generate the refined mesh using:
+
+gradation_params = [
+(150.0, 10000.0, 3.0),
+(250.0, 10000.0, 1.75, 0.002),
+(600.0, 10000.0, 1.5, 0.001),
+(2000.0, 10000.0, 0.5)
+]
+# Reproducing the Original Mesh
+
+To regenerate the original mesh, replace the current gradation_params with the original parameter set used in the example and rerun:
+
+python3 estuary_mesh_generation_3.py
+
