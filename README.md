@@ -35,8 +35,8 @@ severn_mesh_fine.msh	Refined mesh generated using modified gradation parameters 
   and converted mesh shapefiles are not treated as source files here.
 - The shared helper in `mesh_utils/` writes meshes in a format that the local
   `qmesh3` workflow can read back reliably.
-  
-  # Current Configuration
+
+# Current Configuration
 
 The version of estuary_mesh_generation_3.py in this repository is configured to generate the refined mesh using:
 
